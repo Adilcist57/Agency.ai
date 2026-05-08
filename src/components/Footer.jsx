@@ -124,11 +124,7 @@ const Footer = ({ theme }) => {
             target="_blank"
             rel="noopener noreferrer"
           >
-            <img
-              src={assets.linkedIn_icon}
-              alt='linkedin'
-              className='hover:scale-110 transition'
-            />
+           
           </a>
 
         </div>

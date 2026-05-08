@@ -23,7 +23,6 @@ import person_icon from './person_icon.svg'
 import facebook_icon from './facebook_icon.svg'
 import instagram_icon from './instagram_icon.svg'
 import twitter_icon from './twitter_icon.svg'
-import linkedIn_icon from './linkedIn_icon.svg'
 import airbnb_logo from './airbnb_logo.svg'
 import google_logo from './google_logo.svg'
 import menu_icon_dark  from './menu_icon_dark.svg'
@@ -71,7 +70,6 @@ const assests = {
     facebook_icon,
     instagram_icon,
     twitter_icon,
-    linkedIn_icon,
     dark_icon,
     menu_icon_dark,
     sun_icon,
